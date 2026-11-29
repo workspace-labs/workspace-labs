@@ -124,7 +124,7 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/workspace-labs/checkflow"><img src="https://raw.githubusercontent.com/workspace-labs/checkflow/main/media/checkflow-hero.png" alt="checkflow"></a><br>
+<a href="https://github.com/workspace-labs/checkflow"><img src="https://raw.githubusercontent.com/workspace-labs/checkflow/main/media/checkflow-hero-v2.jpg" alt="checkflow"></a><br>
 <h3><a href="https://github.com/workspace-labs/checkflow">checkflow</a></h3>
 <p>A skill for checking a finished project against what the client approved, before handover.</p>
 <p><a href="https://github.com/workspace-labs/checkflow#install"><strong>Install →</strong></a></p>
