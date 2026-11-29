@@ -72,7 +72,7 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/workspace-labs/software-engineering-build-standard"><img src="https://raw.githubusercontent.com/workspace-labs/software-engineering-build-standard/main/media/the-whole-map.png" alt="software-engineering-build-standard"></a><br>
+<a href="https://github.com/workspace-labs/software-engineering-build-standard"><img src="https://raw.githubusercontent.com/workspace-labs/software-engineering-build-standard/main/media/build-standard-hero.jpg" alt="software-engineering-build-standard"></a><br>
 <h3><a href="https://github.com/workspace-labs/software-engineering-build-standard">software-engineering-build-standard</a></h3>
 <p>An engineering standard for AI agents that build software.</p>
 <p><a href="https://github.com/workspace-labs/software-engineering-build-standard#install"><strong>Install →</strong></a></p>
