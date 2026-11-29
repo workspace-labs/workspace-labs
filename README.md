@@ -33,7 +33,7 @@
 <p><a href="https://github.com/workspace-labs/introflow#install"><strong>Install →</strong></a></p>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/workspace-labs/workflow-project"><img src="https://raw.githubusercontent.com/workspace-labs/workflow-project/main/media/workflow-project-hero.png" alt="workflow-project"></a><br>
+<a href="https://github.com/workspace-labs/workflow-project"><img src="https://raw.githubusercontent.com/workspace-labs/workflow-project/main/media/workflow-project-hero-v2.jpg" alt="workflow-project"></a><br>
 <h3><a href="https://github.com/workspace-labs/workflow-project">workflow-project</a></h3>
 <p>Understand a new project first, then hand over how it works from A to Z.</p>
 <p><a href="https://github.com/workspace-labs/workflow-project#install"><strong>Install →</strong></a></p>
