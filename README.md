@@ -12,9 +12,9 @@
 
 <table>
 <tr>
-<td width="55%"><a href="https://github.com/workspace-labs/weekflow"><img src="https://raw.githubusercontent.com/workspace-labs/weekflow/main/media/weekflow-hero.png" alt="weekflow" width="100%"></a></td>
+<td width="55%"><a href="https://github.com/workspace-labs/weekflow"><img src="https://raw.githubusercontent.com/workspace-labs/weekflow/main/media/weekflow-hero-v2.jpg" alt="weekflow" width="100%"></a></td>
 <td valign="middle">
-<code>0.2.1</code> &nbsp;🆕
+<code>0.2.2</code> &nbsp;🆕
 <h3><a href="https://github.com/workspace-labs/weekflow">weekflow</a></h3>
 <p>A skill for running weekly client meetings from the project's real work.</p>
 <p><a href="https://github.com/workspace-labs/weekflow#install"><strong>Install →</strong></a></p>
