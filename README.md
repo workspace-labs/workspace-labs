@@ -78,19 +78,11 @@
 <p><a href="https://github.com/workspace-labs/software-engineering-build-standard#install"><strong>Install →</strong></a></p>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/workspace-labs/ultracode-discipline"><img src="https://raw.githubusercontent.com/workspace-labs/ultracode-discipline/main/media/ultracode-discipline-hero.png" alt="ultracode-discipline"></a><br>
-<h3><a href="https://github.com/workspace-labs/ultracode-discipline">ultracode-discipline</a></h3>
-<p>Disciplined multi-agent execution for Claude UltraCode.</p>
-<p><a href="https://github.com/workspace-labs/ultracode-discipline#install"><strong>Install →</strong></a></p>
-</td>
-<td width="33%" valign="top">
 <a href="https://github.com/workspace-labs/agent-health-checks"><img src="https://raw.githubusercontent.com/workspace-labs/agent-health-checks/main/media/health-checks.png" alt="agent-health-checks"></a><br>
 <h3><a href="https://github.com/workspace-labs/agent-health-checks">agent-health-checks</a></h3>
 <p>Two read-only checkers for AI agents.</p>
 <p><a href="https://github.com/workspace-labs/agent-health-checks#install"><strong>Install →</strong></a></p>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/workspace-labs/agent-builder-handoff"><img src="https://raw.githubusercontent.com/workspace-labs/agent-builder-handoff/main/media/builder-handoff-hero.png" alt="agent-builder-handoff"></a><br>
 <h3><a href="https://github.com/workspace-labs/agent-builder-handoff">agent-builder-handoff</a></h3>
