@@ -12,9 +12,9 @@
 
 <table>
 <tr>
-<td width="55%"><a href="https://github.com/workspace-labs/Roadmap-ORDANX"><img src="https://raw.githubusercontent.com/workspace-labs/Roadmap-ORDANX/main/media/workflow-today-2.png" alt="Roadmap-ORDANX" width="100%"></a></td>
+<td width="55%"><a href="https://github.com/workspace-labs/Roadmap-ORDANX"><img src="https://raw.githubusercontent.com/workspace-labs/Roadmap-ORDANX/main/media/roadmap-ordanx-hero.jpg" alt="Roadmap-ORDANX" width="100%"></a></td>
 <td valign="middle">
-<code>0.2.1</code> &nbsp;🆕
+<code>0.2.3</code> &nbsp;🆕
 <h3><a href="https://github.com/workspace-labs/Roadmap-ORDANX">Roadmap-ORDANX</a></h3>
 <p>How WorkSpace Labs works, step by step, on a real project.</p>
 <p><a href="https://github.com/workspace-labs/Roadmap-ORDANX"><strong>Install →</strong></a></p>
