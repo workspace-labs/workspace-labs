@@ -12,12 +12,12 @@
 
 <table>
 <tr>
-<td width="55%"><a href="https://github.com/workspace-labs/Roadmap-ORDANX"><img src="https://raw.githubusercontent.com/workspace-labs/Roadmap-ORDANX/main/media/roadmap-ordanx-hero.jpg" alt="Roadmap-ORDANX" width="100%"></a></td>
+<td width="55%"><a href="https://github.com/workspace-labs/code-diagram"><img src="https://raw.githubusercontent.com/workspace-labs/code-diagram/main/media/code-diagram-hero.png" alt="code-diagram" width="100%"></a></td>
 <td valign="middle">
-<code>0.2.3</code> &nbsp;🆕
-<h3><a href="https://github.com/workspace-labs/Roadmap-ORDANX">Roadmap-ORDANX</a></h3>
-<p>How WorkSpace Labs works, step by step, on a real project.</p>
-<p><a href="https://github.com/workspace-labs/Roadmap-ORDANX"><strong>Install →</strong></a></p>
+<code>0.1.2</code> &nbsp;🆕
+<h3><a href="https://github.com/workspace-labs/code-diagram">code-diagram</a></h3>
+<p>An agent skill that draws how a built project works inside its code. Open any card to see the real lines behind it.</p>
+<p><a href="https://github.com/workspace-labs/code-diagram#install"><strong>Install →</strong></a></p>
 </td>
 </tr>
 </table>
@@ -116,6 +116,12 @@
 <table>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/workspace-labs/Roadmap-ORDANX"><img src="https://raw.githubusercontent.com/workspace-labs/Roadmap-ORDANX/main/media/roadmap-ordanx-hero.jpg" alt="Roadmap-ORDANX"></a><br>
+<h3><a href="https://github.com/workspace-labs/Roadmap-ORDANX">Roadmap-ORDANX</a></h3>
+<p>How WorkSpace Labs works, step by step, on a real project.</p>
+<p><a href="https://github.com/workspace-labs/Roadmap-ORDANX"><strong>Install →</strong></a></p>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/workspace-labs/project-journey"><img src="https://raw.githubusercontent.com/workspace-labs/project-journey/main/media/build-or-develop.png" alt="project-journey"></a><br>
 <h3><a href="https://github.com/workspace-labs/project-journey">project-journey</a></h3>
 <p>Which skill first, and which comes next.</p>
@@ -127,14 +133,14 @@
 <p>A skill for running weekly client meetings from the project's real work.</p>
 <p><a href="https://github.com/workspace-labs/weekflow#install"><strong>Install →</strong></a></p>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/workspace-labs/checkflow"><img src="https://raw.githubusercontent.com/workspace-labs/checkflow/main/media/checkflow-hero-v2.jpg" alt="checkflow"></a><br>
 <h3><a href="https://github.com/workspace-labs/checkflow">checkflow</a></h3>
 <p>A skill for checking a finished project against what the client approved, before handover.</p>
 <p><a href="https://github.com/workspace-labs/checkflow#install"><strong>Install →</strong></a></p>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/workspace-labs/agent-review-handoff"><img src="https://raw.githubusercontent.com/workspace-labs/agent-review-handoff/main/media/independent-review-handoff-hero.png" alt="agent-review-handoff"></a><br>
 <h3><a href="https://github.com/workspace-labs/agent-review-handoff">agent-review-handoff</a></h3>
