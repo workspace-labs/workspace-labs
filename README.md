@@ -12,9 +12,9 @@
 
 <table>
 <tr>
-<td width="55%"><a href="https://github.com/workspace-labs/code-diagram"><img src="https://raw.githubusercontent.com/workspace-labs/code-diagram/main/media/code-diagram-hero.png" alt="code-diagram" width="100%"></a></td>
+<td width="55%"><a href="https://github.com/workspace-labs/code-diagram"><img src="https://raw.githubusercontent.com/workspace-labs/code-diagram/main/media/code-diagram-hero-v2.jpg" alt="code-diagram" width="100%"></a></td>
 <td valign="middle">
-<code>0.1.2</code> &nbsp;🆕
+<code>0.3.0</code> &nbsp;🆕
 <h3><a href="https://github.com/workspace-labs/code-diagram">code-diagram</a></h3>
 <p>An agent skill that draws how a built project works inside its code. Open any card to see the real lines behind it.</p>
 <p><a href="https://github.com/workspace-labs/code-diagram#install"><strong>Install →</strong></a></p>
