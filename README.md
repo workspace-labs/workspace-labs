@@ -10,9 +10,11 @@
 
 ## About
 
-WorkSpace Labs makes agent skills for people who build with AI and want to stay the one who decides. Each skill makes the agent do three things: ask first, show its work, and wait for a human yes.
+WorkSpace Labs builds software with AI agents, the careful way: the agent does the work, and a human decides.
 
-Every skill here is free and open, and written in plain words.
+Here you will find the skills we use, the projects we build with them, and the proof of each step.
+
+Every skill is free and open, and written in plain words.
 
 Built by Mohammad and his AI agents.
 
