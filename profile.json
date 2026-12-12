@@ -2,13 +2,63 @@
   "owner": "workspace-labs",
   "exclude": ["workspace-labs", "workspace-labs-site"],
   "hide_topic": "hide-from-profile",
+
+  "hero": "media/profile-hero-v2.png",
+  "hero_alt": "WorkSpace Labs. Fast is easy. Right is the work. AI agents can build fast. The hard part is knowing whether what they built is right.",
+  "links": [
+    {"text": "Website ↗", "url": "https://workspace-labs.net"},
+    {"text": "LinkedIn", "url": "https://www.linkedin.com/in/workspacelabs"},
+    {"text": "X", "url": "https://x.com/workspacelabs91"}
+  ],
+
+  "about": [
+    "WorkSpace Labs makes agent skills for people who build with AI and want to stay the one who decides. Each skill makes the agent do three things: ask first, show its work, and wait for a human yes.",
+    "Every skill here is free and open, and written in plain words.",
+    "Built by Mohammad and his AI agents."
+  ],
+
+  "projects_title": "🏗 Built with our own skills",
+  "projects": [
+    {"repo": "Roadmap-ORDANX", "name": "ORDANX",
+     "blurb": "A store-keeping app for Mac and Android tablet. Each step is done with the skills on this page, and each step leaves its proof here: the meetings, the workflow, the documents. The app's code is private.",
+     "link_text": "See how it was built →"}
+  ],
+
+  "featured_title": "Start with these",
+  "featured_note": {"cards": 6, "text": "Follow these six in order. The full road is in [project-journey](https://github.com/workspace-labs/project-journey)."},
+  "featured": ["project-docs", "workflow-project", "frameflow",
+               "software-engineering-build-standard", "break-it", "checkflow"],
+
+  "examples": {
+    "project-docs": "https://github.com/workspace-labs/project-docs#see-an-example",
+    "introflow": "https://github.com/workspace-labs/introflow/tree/main/skills/introflow/examples",
+    "frameflow": "https://github.com/workspace-labs/frameflow/tree/main/skills/frameflow/examples",
+    "break-it": "https://github.com/workspace-labs/break-it/blob/main/examples/shop-app-report.md"
+  },
+
+  "blurbs": {
+    "project-docs": "The documents your project needs, written with you first.",
+    "workflow-project": "Understand a new project, then draw how it works.",
+    "code-diagram": "Draws how a built project works inside its code.",
+    "break-it": "The reviewer attacks a throwaway copy of your app before you ship.",
+    "software-engineering-build-standard": "An engineering standard for agents that build software.",
+    "weekflow": "Weekly client meetings from the project's real work.",
+    "checkflow": "Checks a finished project against what the client approved.",
+    "vibe-to-engineering": "Checks whether a project needs restructuring, then migrates it in approved phases."
+  },
+
   "sections": [
     {"title": "📄 Documents your project needs",
-     "repos": ["introflow", "workflow-project", "project-docs", "frameflow", "deckcraft", "week-planner"]},
+     "repos": ["project-docs", "workflow-project", "frameflow", "introflow", "deckcraft", "week-planner"]},
+    {"title": "🤝 With the client, start to handover",
+     "repos": ["project-journey", "weekflow", "checkflow"]},
+    {"title": "🔍 Check before you ship",
+     "repos": ["code-diagram", "break-it", "agent-health-checks"]},
     {"title": "🧑‍✈️ Agent discipline",
-     "repos": ["software-engineering-build-standard", "ultracode-discipline", "agent-health-checks", "agent-builder-handoff"]},
+     "repos": ["software-engineering-build-standard", "agent-builder-handoff", "agent-review-handoff"]},
     {"title": "✋ Human gate",
      "repos": ["human-handoff", "vibe-to-engineering"]}
   ],
+  "fold_title": "Every skill and guide, shelf by shelf",
   "more_title": "🧩 More"
 }
